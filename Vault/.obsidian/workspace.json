@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "8619bef9fb234d50",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc0c19bfbfb1853f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "391fdac8fcc7a875",
+            "type": "leaf",
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "Milestones/01-Milestone.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "icon": "lucide-trello",
+              "title": "01-Milestone"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6e1a595806254ee9",
+    "type": "split",
+    "children": [
+      {
+        "id": "0b44fb82d2e5949e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "46dfda46093ef151",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b386b309c58e8b56",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "49855d0c4f823c1b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6a66d02c1c0aa159",
+    "type": "split",
+    "children": [
+      {
+        "id": "b872788511be0b96",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fc626fd8792fd9ad",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Milestones/01-Milestone.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 01-Milestone"
+            }
+          },
+          {
+            "id": "269b3c08e3b4e1e8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8d833ff405186b84",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "81e85ca0116b470e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "70331c867c4a4dc1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "391fdac8fcc7a875",
+  "lastOpenFiles": [
+    "Milestones/00-Milestones.md",
+    "Docs/43-Integration-Contracts.md",
+    "Docs/50-API-Spec.md",
+    "Docs/60-Acceptance-Criteria.md",
+    "Docs/61-Quality-Gates.md",
+    "Docs/99-Change-Log.md",
+    "Docs/42-Data-Model.md",
+    "Docs/41-Tech-Stack.md",
+    "Docs/40-System-Architecture.md",
+    "Docs/32-UI-Spec.md",
+    "Docs/31-Screen-Map.md",
+    "Docs/30-UX-Flow-Map.md",
+    "Docs/21-Non-Functional-Requirements.md",
+    "Docs/20-Functional-Requirements.md",
+    "Docs/12-Orchestrator-Execution-Draft.md",
+    "Docs/11-Feature-Map.md",
+    "Docs/10-Product-Scope.md",
+    "Docs/03-Decision-Log.md",
+    "Docs/02-Glossary.md",
+    "Docs/01-Documentation-Standards.md",
+    "Docs/00-Start-Here.md",
+    "Milestones/01-Milestone.md",
+    "00-Vault-Home.md",
+    "32-UI-Spec.md",
+    "00-Start-Here.md",
+    "01-Documentation-Standards.md",
+    "Untitled.base",
+    "Untitled 1.base",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}

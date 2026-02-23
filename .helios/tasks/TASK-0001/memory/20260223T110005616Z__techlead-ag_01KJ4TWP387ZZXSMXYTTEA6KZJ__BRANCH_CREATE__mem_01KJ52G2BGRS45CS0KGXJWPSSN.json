@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "memory_id": "mem_01KJ52G2BGRS45CS0KGXJWPSSN",
+  "task_id": "TASK-0001",
+  "actor_ref": "techlead-ag_01KJ4TWP387ZZXSMXYTTEA6KZJ",
+  "agent_type": "techlead",
+  "agent_id": "ag_01KJ4TWP387ZZXSMXYTTEA6KZJ",
+  "event_type": "BRANCH_CREATE",
+  "status_before": "TODO",
+  "status_after": "INPROGRESS",
+  "summary": "Created task branch task/TASK-0001-task-0001-implement-a-minimal-browser-tic-tac-toe-game-as-a-sing",
+  "context": {
+    "governance_hash": "2243179e4dbb7ba11040392a7eb877a9294d90c63345f05dc7ef6c61e8fa94bc",
+    "governance_profile_path": ".helios/policies/agent-governance.md"
+  },
+  "created_at": "2026-02-23T11:00:05.616Z"
+}

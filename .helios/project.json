@@ -1,0 +1,12 @@
+{
+  "project_id": "prj_01KJ4SZ219YMCPPXDD1DQGFM93",
+  "project_path": "/Users/alexeyshnigir/Documents/git/test",
+  "active_milestone_file": "Vault/Milestones/01-Milestone.md",
+  "max_parallel_tasks": 1,
+  "project_prompt": "",
+  "credential_refs": {
+    "openai": "prj_01KJ4SZ219YMCPPXDD1DQGFM93_openai"
+  },
+  "governance_profile_path": ".helios/policies/agent-governance.md",
+  "session_handoff_path": ".helios/sessions/latest-handoff.json"
+}

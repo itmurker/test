@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "memory_id": "mem_01KJ50D3Y4D5V7WCBWR0KY5CEK",
+  "task_id": "TASK-0001",
+  "actor_ref": "codex-intake",
+  "agent_type": "codex",
+  "agent_id": "intake",
+  "event_type": "DRAFT_INTAKE",
+  "status_before": null,
+  "status_after": "DRAFT",
+  "summary": "Intake request req_20260223102331: Build a minimal browser-based Tic-Tac-Toe game in the simplest form, preferably as a single HTML file.",
+  "context": {
+    "governance_hash": "2243179e4dbb7ba11040392a7eb877a9294d90c63345f05dc7ef6c61e8fa94bc",
+    "governance_profile_path": ".helios/policies/agent-governance.md",
+    "intake_source": "codex",
+    "request_id": "req_20260223102331"
+  },
+  "created_at": "2026-02-23T10:23:31.780Z"
+}

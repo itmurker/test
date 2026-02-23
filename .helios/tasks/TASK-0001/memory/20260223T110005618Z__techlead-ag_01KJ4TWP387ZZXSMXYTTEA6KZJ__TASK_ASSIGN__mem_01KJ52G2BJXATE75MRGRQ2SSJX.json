@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "memory_id": "mem_01KJ52G2BJXATE75MRGRQ2SSJX",
+  "task_id": "TASK-0001",
+  "actor_ref": "techlead-ag_01KJ4TWP387ZZXSMXYTTEA6KZJ",
+  "agent_type": "techlead",
+  "agent_id": "ag_01KJ4TWP387ZZXSMXYTTEA6KZJ",
+  "event_type": "TASK_ASSIGN",
+  "status_before": "TODO",
+  "status_after": "INPROGRESS",
+  "summary": "Assigned developer ag_01KJ4TVS9S4G603DA2H1TSC47S to active task execution",
+  "context": {
+    "governance_hash": "2243179e4dbb7ba11040392a7eb877a9294d90c63345f05dc7ef6c61e8fa94bc",
+    "governance_profile_path": ".helios/policies/agent-governance.md",
+    "developer_id": "ag_01KJ4TVS9S4G603DA2H1TSC47S"
+  },
+  "created_at": "2026-02-23T11:00:05.618Z"
+}
